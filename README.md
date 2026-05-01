@@ -3,6 +3,9 @@
 Interactive multi-page Streamlit application for analyzing price trends, returns, risk metrics, and anomaly insights across financial assets (ETFs and stocks).
 
 ---
+## 🚀 Live Demo
+
+👉 https://market-risk-performance-dashboard.streamlit.app/
 
 ## 🔍 Overview
 
@@ -94,7 +97,7 @@ market-risk-performance-dashboard/
 Clone the repository:
 
 ```
-git clone <your-repo-link>
+git clone <https://github.com/MayeDiaz818/market-risk-performance-dashboard.git>
 cd market-risk-performance-dashboard
 ```
 
